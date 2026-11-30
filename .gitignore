@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# agent-bridge local data
+.venv/
+*.db
+*.sqlite
+bridge-data.json
+
+# local diagram build output
+.archify/
